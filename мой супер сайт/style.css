@@ -1,0 +1,133 @@
+:root{
+    --gray: #808080;
+    --beli: #F5F5F5;
+    --black: #000000;
+    --blue:   #0099ff;
+}
+*{
+    margin: 0;
+    padding: 0;
+
+    background-image: url("images/фон.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.media {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 15px;
+    border: 2px solid #00c8ff;
+    box-shadow: 0 0 20px rgba(0, 200, 255, 0.3);
+    margin-bottom: 25px;
+}
+.header__container{
+    max-width: 1096px;
+    margin-inline: auto;
+}  
+.header__nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}  
+.header__logo{
+    height: auto;
+    width: 250px;
+}
+
+.header__list{
+    display:flex;
+    /* list-style: decimal-leading-zero; */
+    gap:49px;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style:none;
+}
+.header__list-link{
+    font-family: "Zeyada", cursive;
+    font-style: normal;
+    font-size: 30px;
+    font-weight: 1000;
+    color: var(--gray); 
+    transition: color 0.3s;
+}
+.header__list-link:hover{
+    color: var(--beli); 
+}
+.link{
+    font-style: normal;
+    font-size: 20px;
+    font-weight: 1000;
+    color: var(--gray); 
+    transition: color 0.3s;
+}
+.link:hover{
+    color: var(--blue); 
+}
+
+body{
+    font-family: "DM Sans", sans-serif;
+    color: var(--beli);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+.razdelenie{
+    justify-content: space-between;
+    gap:50px;
+    display:flex;
+    max-width: 1200px;
+    align-items: stretch;
+}
+main{ 
+    flex:3;
+}
+aside{
+    flex:1;
+    border-left: 3px solid #00c8ff;
+}
+.button {
+    display: block;
+    padding: 5px 15px;
+    background: linear-gradient(135deg, #1166cc, #00c8ff);
+    color: white;
+
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Zeyada", cursive;
+    
+
+    border: 1px solid #56dfff;
+    border-radius: 22px;
+    cursor: pointer;
+
+    text-decoration: none;
+
+    box-shadow: 0 0 12px rgba(0, 195, 255, 0.3);
+
+    transition: all 0.3s ease;
+}
+.button:hover {
+    transform: translateY(-1px) scale(1.05);
+        background: linear-gradient(135deg, #007bff, #00e5ff);
+
+    box-shadow:
+        0 0 15px rgba(0, 195, 255, 0.7),
+        0 0 35px rgba(0, 195, 255, 0.4);
+}
+.button:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: 0 0 8px rgba(0, 195, 255, 0.4);
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
